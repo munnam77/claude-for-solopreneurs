@@ -1,0 +1,21 @@
+{
+  "name": "claude-for-solopreneurs",
+  "version": "0.1.0",
+  "description": "10 Claude skills for running a software business solo: product, launch, support, docs, pricing.",
+  "author": "munnam77",
+  "license": "MIT",
+  "repository": "https://github.com/munnam77/claude-for-solopreneurs",
+  "keywords": ["claude-code", "skills", "solopreneur", "indie-hacker", "founder"],
+  "skills": [
+    "skills/product-planner",
+    "skills/landing-page-writer",
+    "skills/launch-checklist",
+    "skills/metrics-dashboard-gen",
+    "skills/support-reply",
+    "skills/docs-writer",
+    "skills/pricing-tester",
+    "skills/changelog-human",
+    "skills/email-campaign",
+    "skills/mvp-scoper"
+  ]
+}
